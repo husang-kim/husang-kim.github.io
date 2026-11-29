@@ -26,8 +26,11 @@ permalink: /research
 <a href="/files/HSK_MMP.pdf" target="_blank">Working Paper</a>
 <a href = "https://www.nber.org/papers/w36004?utm_campaign=ntwh&utm_medium=email&utm_source=ntwg11" target="_blank">NBER</a>
 <a href = "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7681499" target="_blank">SSRN</a>
-<a href = "https://www.ifo.de/en/cesifo/publications/2026/working-paper/main-monetary-policy-shock" target="_blank">CESifo</a>   
+<a href = "https://www.ifo.de/en/cesifo/publications/2026/working-paper/main-monetary-policy-shock" target="_blank">CESifo</a>
 </div>
+<div class="paper-data">
+<a href="https://www.dropbox.com/scl/fi/01d7xih9r7b00ccegrcqc/MMP_Data_11192026.xlsx?rlkey=3jjycsaqkayoj9wi6iav629zn&dl=0" target="_blank">MMP shock Data</a>
+</div>  
 </div>
 
 <div class="paper">
